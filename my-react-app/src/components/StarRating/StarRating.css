@@ -1,0 +1,33 @@
+/* Container của component */
+.star-rating-container {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    justify-content: center; /* Căn giữa nếu muốn */
+}
+
+/* Các nút bấm ngôi sao */
+.star-button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 45px;
+    padding: 0;
+    line-height: 1;
+    transition: transform 0.1s ease-in-out, color 0.2s;
+}
+
+/* Hiệu ứng khi hover */
+.star-button:hover {
+    transform: scale(1.2);
+}
+
+/* Khi sao được chọn hoặc đang hover qua */
+.star-active {
+    color: var(--accent); /* Dùng luôn biến màu tím của bạn cho đồng bộ */
+}
+
+/* Khi sao chưa chọn */
+.star-inactive {
+    color: var(--border); /* Dùng biến màu border từ index.css */
+}

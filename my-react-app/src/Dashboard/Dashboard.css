@@ -1,0 +1,55 @@
+/* Tổng thể Dashboard */
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Sidebar bên trái */
+.sidebar {
+    width: 260px;
+    background-color: #ffffff;
+    border-right: 1px solid #dee2e6;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.sidebar-title {
+    font-size: 1.4rem;
+    color: #333;
+    margin-bottom: 25px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Các mục Menu hình Elip (giống bản vẽ) */
+.menu-item {
+    text-decoration: none;
+    color: #555;
+    background-color: #ffffff;
+    padding: 15px 25px;
+    border: 2px solid #333; /* Đường viền đậm giống nét vẽ tay */
+    border-radius: 50px;    /* Bo góc tối đa tạo hình elip */
+    text-align: center;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    display: block;
+    margin-bottom: 12px;
+}
+
+/* Hiệu ứng khi hover hoặc đang được chọn */
+.menu-item:hover, .menu-item.active {
+    background-color: #333;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+/* Vùng hiển thị nội dung bên phải */
+.content-area {
+    flex: 1;
+    padding: 40px;
+    background-color: #fdfdfd;
+}
